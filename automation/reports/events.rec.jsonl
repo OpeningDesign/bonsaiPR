@@ -424,3 +424,9 @@
 {"ts": "2026-11-28T02:26:52Z", "order": "recorded", "pr": 8429, "event": "removed", "from": "merged"}
 {"ts": "2026-11-28T02:26:52Z", "order": "recorded", "pr": 9327, "event": "removed", "from": "merged"}
 {"ts": "2026-11-28T02:26:52Z", "order": "recorded", "pr": 10368, "event": "added", "to": "merged"}
+{"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10347, "event": "updated", "status": "merged", "from_head": "a524bf1", "to_head": "1ac2478"}
+{"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10348, "event": "updated", "status": "merged", "from_head": "5db11f7", "to_head": "11dbd43"}
+{"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10368, "event": "updated", "status": "merged", "from_head": "b46aa23", "to_head": "56a728a"}
+{"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10391, "event": "added", "to": "merged"}
+{"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10399, "event": "added", "to": "merged"}
+{"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10400, "event": "added", "to": "merged"}

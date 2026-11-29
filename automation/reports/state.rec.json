@@ -1,23 +1,23 @@
 {
   "base": "v0.9.0",
-  "base_commit": "9e02d93ad6cd9450757a1f027c695d45a24b6503",
+  "base_commit": "ced7b3575c5f98941a27afe3971c249b81bc406a",
   "counts": {
     "failed": 10,
-    "merged": 186,
+    "merged": 189,
     "skipped_conflict": 1,
     "skipped_draft": 0,
-    "total": 197
+    "total": 200
   },
-  "generated_at": "2026-11-28T02:31:28Z",
+  "generated_at": "2026-11-29T18:35:44Z",
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:46e90119bdae39bf693133f6314efd849b2475d4567875cc446ecb398f6a7c08",
+    "digest": "sha256:786798adf9ff0f1b66bfba419fbd1f76816cb0277cb1d193dc1815a8dc73f99b",
     "mode": "allowlist",
     "name": "openingdesign",
-    "pinned_prs": 188,
-    "selected": 197,
+    "pinned_prs": 191,
+    "selected": 200,
     "url": "https://github.com/OpeningDesign/bonsaiPR/blob/main/profiles/openingdesign.json"
   },
   "prs": {
@@ -144,7 +144,7 @@
     "10347": {
       "author": "theoryshaw",
       "branch": "multi_item_edit_6286",
-      "head": "a524bf1",
+      "head": "1ac2478",
       "status": "merged",
       "title": "Bonsai: edit several representation items at once",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10347"
@@ -152,7 +152,7 @@
     "10348": {
       "author": "theoryshaw",
       "branch": "extrusion_handle_10346",
-      "head": "5db11f7",
+      "head": "11dbd43",
       "status": "merged",
       "title": "Bonsai: edit extrusion depth and direction with a handle in edit mode",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10348"
@@ -176,10 +176,34 @@
     "10368": {
       "author": "theoryshaw",
       "branch": "shape_aspect_material_ui",
-      "head": "b46aa23",
+      "head": "56a728a",
       "status": "merged",
       "title": "Bonsai: material constituents, separate and join for representation items",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10368"
+    },
+    "10391": {
+      "author": "theoryshaw",
+      "branch": "debug_info_more_fields",
+      "head": "1b1a9ea",
+      "status": "merged",
+      "title": "Bonsai: add code, model and unit debug info",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10391"
+    },
+    "10399": {
+      "author": "theoryshaw",
+      "branch": "add_revolved_area_solid",
+      "head": "41f72f6",
+      "status": "merged",
+      "title": "Bonsai: add revolved area solid items in item mode",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10399"
+    },
+    "10400": {
+      "author": "theoryshaw",
+      "branch": "revolve_item_handles",
+      "head": "f6ed2f5",
+      "status": "merged",
+      "title": "Bonsai: edit revolved items with handles in edit mode",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10400"
     },
     "5452": {
       "author": "chiragsingh1711",
@@ -1604,8 +1628,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2611280229",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2611280229"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
