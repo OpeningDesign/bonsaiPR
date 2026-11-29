@@ -8,7 +8,7 @@
     "skipped_draft": 0,
     "total": 200
   },
-  "generated_at": "2026-11-29T18:35:44Z",
+  "generated_at": "2026-11-29T18:40:36Z",
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
@@ -1628,8 +1628,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": null,
-    "url": null
+    "tag": "v0.9.0-alpha2611291839",
+    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2611291839"
   },
   "removed_api_calls": [],
   "schema": 2,
