@@ -46,9 +46,9 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611291839/Frankenstein_bonsaiPR_py311-0.9.0-alpha2611291839-linux-x64.zip",
-      "archive_size": 171233874,
-      "archive_hash": "sha256:8b204b1d248a19d04ba136407b15421ce9a4550d63e30978fd65587ad36de79d"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611292117/Frankenstein_bonsaiPR_py311-0.9.0-alpha2611292117-linux-x64.zip",
+      "archive_size": 171236441,
+      "archive_hash": "sha256:f68d3b275e18aa53aebdacf80fb557f7e74f0f1265fa59a8973bd85dc7b45ae0"
     },
     {
       "schema_version": "1.0.0",
@@ -94,9 +94,9 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611291839/Frankenstein_bonsaiPR_py311-0.9.0-alpha2611291839-macos-arm64.zip",
-      "archive_size": 142918494,
-      "archive_hash": "sha256:9cfde7fd382a3baa7c0ee0af100fd1388e88469bd42c9c6fb230c5f2195a3400"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611292117/Frankenstein_bonsaiPR_py311-0.9.0-alpha2611292117-macos-arm64.zip",
+      "archive_size": 142921079,
+      "archive_hash": "sha256:4b908dcd649767fa0362e8cd2d02847f7f0dce551b271cee25d53515afe9d3fc"
     },
     {
       "schema_version": "1.0.0",
@@ -142,9 +142,9 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611291839/Frankenstein_bonsaiPR_py311-0.9.0-alpha2611291839-windows-x64.zip",
-      "archive_size": 144072511,
-      "archive_hash": "sha256:5f86d6432420901b00a832c4a0701148766e6c3e7fbba17ba61bbd21287572ff"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611292117/Frankenstein_bonsaiPR_py311-0.9.0-alpha2611292117-windows-x64.zip",
+      "archive_size": 144075068,
+      "archive_hash": "sha256:d17538586b324c3cccaa4dc4da731b9493ab0793121ea4430d8cf07fc8074ef9"
     },
     {
       "schema_version": "1.0.0",
@@ -190,9 +190,9 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611291839/Frankenstein_bonsaiPR_py313-0.9.0-alpha2611291839-linux-x64.zip",
-      "archive_size": 171874650,
-      "archive_hash": "sha256:fd7b40368b8f1572d0d822c2e583c16c14c7b4d1ab30f4a2cb098f8f04562581"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611292117/Frankenstein_bonsaiPR_py313-0.9.0-alpha2611292117-linux-x64.zip",
+      "archive_size": 171877217,
+      "archive_hash": "sha256:265904099026387327ed12e18b29fcff2cf888af78d33824161c66601399c1aa"
     },
     {
       "schema_version": "1.0.0",
@@ -238,9 +238,9 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611291839/Frankenstein_bonsaiPR_py313-0.9.0-alpha2611291839-macos-arm64.zip",
-      "archive_size": 142907943,
-      "archive_hash": "sha256:31cd095c53cb2ea484d1538cfd23704a29ba357479fae9068b524b90dc026b4b"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611292117/Frankenstein_bonsaiPR_py313-0.9.0-alpha2611292117-macos-arm64.zip",
+      "archive_size": 142910506,
+      "archive_hash": "sha256:b12361c3e4678adfdbb779a66934bb92de0342fc78165971ffa5127d755a001c"
     },
     {
       "schema_version": "1.0.0",
@@ -286,9 +286,9 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611291839/Frankenstein_bonsaiPR_py313-0.9.0-alpha2611291839-windows-x64.zip",
-      "archive_size": 145995221,
-      "archive_hash": "sha256:bc594b624758050e675ac64febcd3bff7db34f6546ccab92ceb7903814674c36"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2611292117/Frankenstein_bonsaiPR_py313-0.9.0-alpha2611292117-windows-x64.zip",
+      "archive_size": 145997813,
+      "archive_hash": "sha256:204f644f3695886914df4cf9abdb61e408aea1557d2680a05a5bf42589e2c4cf"
     }
   ]
 }
