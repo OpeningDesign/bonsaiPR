@@ -430,3 +430,5 @@
 {"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10391, "event": "added", "to": "merged"}
 {"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10399, "event": "added", "to": "merged"}
 {"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10400, "event": "added", "to": "merged"}
+{"ts": "2026-11-29T21:14:00Z", "order": "recorded", "pr": 10391, "event": "updated", "status": "merged", "from_head": "1b1a9ea", "to_head": "a7739b9"}
+{"ts": "2026-11-29T21:14:00Z", "order": "recorded", "pr": 10403, "event": "added", "to": "merged"}

@@ -1,23 +1,23 @@
 {
   "base": "v0.9.0",
-  "base_commit": "ced7b3575c5f98941a27afe3971c249b81bc406a",
+  "base_commit": "cb1ffb301d7642d66f6cd96de3aefa48a3f658b1",
   "counts": {
     "failed": 10,
-    "merged": 189,
+    "merged": 190,
     "skipped_conflict": 1,
     "skipped_draft": 0,
-    "total": 200
+    "total": 201
   },
-  "generated_at": "2026-11-29T18:40:36Z",
+  "generated_at": "2026-11-29T21:14:00Z",
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:786798adf9ff0f1b66bfba419fbd1f76816cb0277cb1d193dc1815a8dc73f99b",
+    "digest": "sha256:2235092bce4da37d8b7472f2eb6ddf8d4b3a16545a5a9e5c5d33ab9bf4dd18c0",
     "mode": "allowlist",
     "name": "openingdesign",
-    "pinned_prs": 191,
-    "selected": 200,
+    "pinned_prs": 192,
+    "selected": 201,
     "url": "https://github.com/OpeningDesign/bonsaiPR/blob/main/profiles/openingdesign.json"
   },
   "prs": {
@@ -184,7 +184,7 @@
     "10391": {
       "author": "theoryshaw",
       "branch": "debug_info_more_fields",
-      "head": "1b1a9ea",
+      "head": "a7739b9",
       "status": "merged",
       "title": "Bonsai: add code, model and unit debug info",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10391"
@@ -204,6 +204,14 @@
       "status": "merged",
       "title": "Bonsai: edit revolved items with handles in edit mode",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10400"
+    },
+    "10403": {
+      "author": "theoryshaw",
+      "branch": "restart_hint_missing_dependency",
+      "head": "cdeccd3",
+      "status": "merged",
+      "title": "Bonsai: suggest restarting Blender when a dependency is missing on load",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10403"
     },
     "5452": {
       "author": "chiragsingh1711",
@@ -1628,8 +1636,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2611291839",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2611291839"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
