@@ -432,3 +432,18 @@
 {"ts": "2026-11-29T18:35:44Z", "order": "recorded", "pr": 10400, "event": "added", "to": "merged"}
 {"ts": "2026-11-29T21:14:00Z", "order": "recorded", "pr": 10391, "event": "updated", "status": "merged", "from_head": "1b1a9ea", "to_head": "a7739b9"}
 {"ts": "2026-11-29T21:14:00Z", "order": "recorded", "pr": 10403, "event": "added", "to": "merged"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7342, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7523, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7653, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7659, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7813, "event": "removed", "from": "skipped_conflict"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7851, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7920, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7937, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7986, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 7993, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 8145, "event": "removed", "from": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 8293, "event": "status", "from": "merged", "to": "failed"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 9307, "event": "updated", "status": "merged", "from_head": "0d47115", "to_head": "d02c9e2"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 10045, "event": "updated", "status": "merged", "from_head": "35f7cd0", "to_head": "1e241fe"}
+{"ts": "2026-12-02T20:53:11Z", "order": "recorded", "pr": 10403, "event": "removed", "from": "merged"}

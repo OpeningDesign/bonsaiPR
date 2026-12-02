@@ -1,23 +1,23 @@
 {
   "base": "v0.9.0",
-  "base_commit": "cb1ffb301d7642d66f6cd96de3aefa48a3f658b1",
+  "base_commit": "29105e0dce6b1995682909b50b5a1c2ba2a5284e",
   "counts": {
-    "failed": 10,
-    "merged": 190,
-    "skipped_conflict": 1,
+    "failed": 1,
+    "merged": 188,
+    "skipped_conflict": 0,
     "skipped_draft": 0,
-    "total": 201
+    "total": 189
   },
-  "generated_at": "2026-11-29T21:18:23Z",
+  "generated_at": "2026-12-02T20:53:11Z",
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:2235092bce4da37d8b7472f2eb6ddf8d4b3a16545a5a9e5c5d33ab9bf4dd18c0",
+    "digest": "sha256:b5c9944527028ecd71e143baa2dc434b08533e52669807e4a7beb7d0637f5c82",
     "mode": "allowlist",
     "name": "openingdesign",
-    "pinned_prs": 192,
-    "selected": 201,
+    "pinned_prs": 189,
+    "selected": 189,
     "url": "https://github.com/OpeningDesign/bonsaiPR/blob/main/profiles/openingdesign.json"
   },
   "prs": {
@@ -40,7 +40,7 @@
     "10045": {
       "author": "theoryshaw",
       "branch": "framing-system",
-      "head": "35f7cd0",
+      "head": "1e241fe",
       "status": "merged",
       "title": "Add parametric framing systems (railings, curtain walls, storefronts)",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10045"
@@ -205,14 +205,6 @@
       "title": "Bonsai: edit revolved items with handles in edit mode",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10400"
     },
-    "10403": {
-      "author": "theoryshaw",
-      "branch": "restart_hint_missing_dependency",
-      "head": "cdeccd3",
-      "status": "merged",
-      "title": "Bonsai: suggest restarting Blender when a dependency is missing on load",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10403"
-    },
     "5452": {
       "author": "chiragsingh1711",
       "branch": "light/newUI",
@@ -236,14 +228,6 @@
       "status": "merged",
       "title": "Add true object mirroring operator",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7003"
-    },
-    "7342": {
-      "author": "DimitriosThe",
-      "branch": "v0.8.0",
-      "head": "e56926e",
-      "status": "failed",
-      "title": "#7331 related: Modifications to include IfcSpace entities in Cost Schedules, as elements and quantities + Project Library extended support for costing and scheduling",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7342"
     },
     "7417": {
       "author": "theoryshaw",
@@ -269,14 +253,6 @@
       "title": "Fix getting elements by predefined property sets in IFC2X3",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7478"
     },
-    "7523": {
-      "author": "ZijianWang-ZW",
-      "branch": "dev/bug/hybrid-kernel-sigsegv-fallback",
-      "head": "370eea1",
-      "status": "failed",
-      "title": "Fix: hybrid kernel sigsegv fallback (0.8.0)",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7523"
-    },
     "7648": {
       "author": "theoryshaw",
       "branch": "extend-profiles-and-extrusions",
@@ -284,22 +260,6 @@
       "status": "merged",
       "title": "closes #3565 - extend profiles and basic extrusions to 3D cursor with…",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7648"
-    },
-    "7653": {
-      "author": "jaliste",
-      "branch": "fix/demo-library-materials",
-      "head": "0e3331e",
-      "status": "failed",
-      "title": "Add material associations to IFC4 Demo Library window/door types",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7653"
-    },
-    "7659": {
-      "author": "jaliste",
-      "branch": "fix/decorator-preview",
-      "head": "509cb57",
-      "status": "failed",
-      "title": "Fix window/door preview alignment regression in ProductDecorator",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7659"
     },
     "7669": {
       "author": "falken10vdl",
@@ -397,14 +357,6 @@
       "title": "Fix #7799: Fix elements hidden when activating plan drawings",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7807"
     },
-    "7813": {
-      "author": "paragforwork",
-      "branch": "new-profiler",
-      "head": "1acce39",
-      "status": "skipped_conflict",
-      "title": "Replaced the old profiler function with the ifcopenshell.util profiler",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7813"
-    },
     "7818": {
       "author": "theoryshaw",
       "branch": "dont_sanitize_drawing_name",
@@ -420,14 +372,6 @@
       "status": "merged",
       "title": "Grid issues",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7833"
-    },
-    "7851": {
-      "author": "rares-radu",
-      "branch": "v0.8.0",
-      "head": "e8fa73c",
-      "status": "failed",
-      "title": "Fixed missing definition resulting in USD support not being built",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7851"
     },
     "7858": {
       "author": "theoryshaw",
@@ -517,22 +461,6 @@
       "title": "Bonsai, drawing sheets show git tag revision history in titleblocks",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7918"
     },
-    "7920": {
-      "author": "falken10vdl",
-      "branch": "fix/ifctester-setuptools-py312-v2",
-      "head": "8f5d499",
-      "status": "failed",
-      "title": "fix(ifctester): add setuptools to venv pip install for Python 3.12+ compatibility",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7920"
-    },
-    "7937": {
-      "author": "JocelinBirling",
-      "branch": "ifcclash_modif",
-      "head": "9338bce",
-      "status": "failed",
-      "title": "Repair IfcClash order",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7937"
-    },
     "7940": {
       "author": "theoryshaw",
       "branch": "Concatenate_selections",
@@ -580,22 +508,6 @@
       "status": "merged",
       "title": "The is a proposal include an **effort estimate** in the commit messag…",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7977"
-    },
-    "7986": {
-      "author": "c-mellueh",
-      "branch": "use-get_class_properties-instead-of-get_class",
-      "head": "8b7348a",
-      "status": "failed",
-      "title": "Use get class properties instead of get class",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7986"
-    },
-    "7993": {
-      "author": "isma3lMB",
-      "branch": "v0.8.0",
-      "head": "ef1e534",
-      "status": "failed",
-      "title": "Ensuring that Entity name is a string",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7993"
     },
     "8005": {
       "author": "theoryshaw",
@@ -668,14 +580,6 @@
       "status": "merged",
       "title": "Fix remove_drawing crash on corrupted drawing",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8123"
-    },
-    "8145": {
-      "author": "RickBrice",
-      "branch": "rab_IfcAxis2PlacementLinear_fix",
-      "head": "b75a689",
-      "status": "failed",
-      "title": "Implements default direction of IfcAxis2PlacementLinear.Axis and RefDirection",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8145"
     },
     "8153": {
       "author": "theoryshaw",
@@ -897,7 +801,7 @@
       "author": "petruconduraru",
       "branch": "fix-loader-guess-origin-no-context-7350",
       "head": "cb2647d",
-      "status": "merged",
+      "status": "failed",
       "title": "Bonsai: guess_false_origin tolerates a file without a project (#7350)",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8293"
     },
@@ -1360,7 +1264,7 @@
     "9307": {
       "author": "theoryshaw",
       "branch": "fix-8603-underlay-render-visibility",
-      "head": "0d47115",
+      "head": "d02c9e2",
       "status": "merged",
       "title": "Fix #8603: drawing underlay renders the previously active drawing's objects",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9307"
@@ -1636,8 +1540,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2611292117",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2611292117"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
