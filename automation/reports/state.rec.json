@@ -8,12 +8,12 @@
     "skipped_draft": 0,
     "total": 189
   },
-  "generated_at": "2026-12-02T21:12:39Z",
+  "generated_at": "2026-12-03T00:14:55Z",
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:4718c4c353fdbe60ad31996071d9da2bd764330de4c5664bbd5a7a157333f774",
+    "digest": "sha256:1a16c4f0404b4eddd2037fd8f9b2f509cb6d40aba8cfa92846ee65bb0d85a68e",
     "mode": "allowlist",
     "name": "openingdesign",
     "pinned_prs": 189,
@@ -40,7 +40,7 @@
     "10045": {
       "author": "theoryshaw",
       "branch": "framing-system",
-      "head": "1e241fe",
+      "head": "c322269",
       "status": "merged",
       "title": "Add parametric framing systems (railings, curtain walls, storefronts)",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10045"
@@ -1543,8 +1543,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612022110",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612022110"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
