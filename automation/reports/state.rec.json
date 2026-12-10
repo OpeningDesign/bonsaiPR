@@ -1,23 +1,23 @@
 {
   "base": "v0.9.0",
-  "base_commit": "29105e0dce6b1995682909b50b5a1c2ba2a5284e",
+  "base_commit": "554c92fdbe829d2857951314087d547649a81ccb",
   "counts": {
     "failed": 0,
-    "merged": 189,
+    "merged": 197,
     "skipped_conflict": 0,
     "skipped_draft": 0,
-    "total": 189
+    "total": 197
   },
-  "generated_at": "2026-12-03T00:25:45Z",
+  "generated_at": "2026-12-10T20:41:35Z",
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:1a16c4f0404b4eddd2037fd8f9b2f509cb6d40aba8cfa92846ee65bb0d85a68e",
+    "digest": "sha256:197d811d3f8833b4e6f1c5dca69fb85327f94bf8a73ab95d72c57bc7349e9a5e",
     "mode": "allowlist",
     "name": "openingdesign",
-    "pinned_prs": 189,
-    "selected": 189,
+    "pinned_prs": 197,
+    "selected": 197,
     "url": "https://github.com/OpeningDesign/bonsaiPR/blob/main/profiles/openingdesign.json"
   },
   "prs": {
@@ -40,7 +40,7 @@
     "10045": {
       "author": "theoryshaw",
       "branch": "framing-system",
-      "head": "c322269",
+      "head": "63d60d7",
       "status": "merged",
       "title": "Add parametric framing systems (railings, curtain walls, storefronts)",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10045"
@@ -204,6 +204,57 @@
       "status": "merged",
       "title": "Bonsai: edit revolved items with handles in edit mode",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10400"
+    },
+    "10438": {
+      "author": "BjornFidder",
+      "branch": "bonsai/ifc-numbering",
+      "head": "4a16719",
+      "status": "merged",
+      "title": "Add spatial IFC numbering to Bonsai",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10438"
+    },
+    "10454": {
+      "author": "theoryshaw",
+      "branch": "space_open_top_extrusion",
+      "head": "94efe63",
+      "status": "merged",
+      "title": "Bonsai: extrude open-top spaces and keep footprint holes",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10454"
+    },
+    "10478": {
+      "author": "theoryshaw",
+      "branch": "library_multi_file_search",
+      "head": "5cd8148",
+      "pinned": true,
+      "status": "merged",
+      "tip": "d0841fa",
+      "title": "Bonsai: load several Project Library files and filter all their assets by name",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10478",
+      "via": "theoryshaw/IfcOpenShell:pr-10478-on-8352"
+    },
+    "10479": {
+      "author": "theoryshaw",
+      "branch": "update_type_from_library_3463",
+      "head": "52326c9",
+      "status": "merged",
+      "title": "Update an appended type from the library",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10479"
+    },
+    "10501": {
+      "author": "theoryshaw",
+      "branch": "demolition_infill_7472_v090",
+      "head": "1004c0d",
+      "status": "merged",
+      "title": "Bonsai: add demolition infills for new openings",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10501"
+    },
+    "10502": {
+      "author": "theoryshaw",
+      "branch": "library_update_row_file",
+      "head": "a2114e5",
+      "status": "merged",
+      "title": "Bonsai: update a library type from its row's own library file",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10502"
     },
     "5452": {
       "author": "chiragsingh1711",
@@ -429,6 +480,17 @@
       "title": "Center IfcOpeningElement bbox on 3D cursor",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7899"
     },
+    "7908": {
+      "author": "theoryshaw",
+      "branch": "fix-3742-coplanar-bonsai-projection_2",
+      "head": "836ff9c",
+      "pinned": true,
+      "status": "merged",
+      "tip": "3f254ee",
+      "title": "* Fix #3742: Remove coplanar boundary lines between adjacent same-mat…",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/7908",
+      "via": "theoryshaw/IfcOpenShell:pr-7908-on-8242"
+    },
     "7915": {
       "author": "theoryshaw",
       "branch": "bulk-switch-representation",
@@ -552,7 +614,7 @@
     "8083": {
       "author": "theoryshaw",
       "branch": "parametric_dimensions",
-      "head": "b392f8e",
+      "head": "5f642b8",
       "status": "merged",
       "title": "Parametric dimensions",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8083"
@@ -1176,6 +1238,14 @@
       "title": "Bonsai: harden BBIM_Boolean.Data parsing against non-list payloads",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8822"
     },
+    "8879": {
+      "author": "petruconduraru",
+      "branch": "7472-null-opening-reps",
+      "head": "1b3f4ef",
+      "status": "merged",
+      "title": "Bonsai: exclude status-filtered openings from boolean cuts (in-memory)",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8879"
+    },
     "8926": {
       "author": "petruconduraru",
       "branch": "feat-6241-fillet-unconnected-lines",
@@ -1443,7 +1513,7 @@
     "9840": {
       "author": "theoryshaw",
       "branch": "dev-environment-system-info",
-      "head": "2c061fa",
+      "head": "5a6893f",
       "status": "merged",
       "title": "Bonsai: report dev environment symlink state in system info",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9840"
@@ -1543,8 +1613,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612030024",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612030024"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
