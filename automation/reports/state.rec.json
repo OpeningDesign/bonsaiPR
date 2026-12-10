@@ -8,12 +8,24 @@
     "skipped_draft": 0,
     "total": 197
   },
-  "generated_at": "2026-12-10T20:46:19Z",
+  "generated_at": "2026-12-10T21:35:09Z",
+  "glue": {
+    "mirror-sync-profile-edits": {
+      "after": [
+        7003,
+        10348
+      ],
+      "detail": "",
+      "from": "theoryshaw/IfcOpenShell:glue/mirror-sync-profile-edits",
+      "sha": "aafc063a4422a75d89c2a2d0af1e6ad3137b3fc9",
+      "status": "applied"
+    }
+  },
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:197d811d3f8833b4e6f1c5dca69fb85327f94bf8a73ab95d72c57bc7349e9a5e",
+    "digest": "sha256:be8688d710d043786f77fb78d3c892d209e213fad9491f52859d19012cf0d249",
     "mode": "allowlist",
     "name": "openingdesign",
     "pinned_prs": 197,
@@ -1613,8 +1625,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612102044",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612102044"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
