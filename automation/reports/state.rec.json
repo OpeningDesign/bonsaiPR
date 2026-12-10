@@ -8,7 +8,7 @@
     "skipped_draft": 0,
     "total": 197
   },
-  "generated_at": "2026-12-10T21:35:09Z",
+  "generated_at": "2026-12-10T21:40:18Z",
   "glue": {
     "mirror-sync-profile-edits": {
       "after": [
@@ -1625,8 +1625,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": null,
-    "url": null
+    "tag": "v0.9.0-alpha2612102138",
+    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612102138"
   },
   "removed_api_calls": [],
   "schema": 2,
