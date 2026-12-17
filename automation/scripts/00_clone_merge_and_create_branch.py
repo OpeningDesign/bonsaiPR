@@ -885,8 +885,10 @@ def apply_branch(entry, applied_numbers):
             capture_output=True, text=True,
         )
         if merge.returncode == 0:
+            # Merge commits are not authorship: a pin's merge of the base would
+            # otherwise credit the curator with the branch's work.
             authors = subprocess.run(
-                ["git", "log", "--format=%an", f"HEAD^1..{sha}"], capture_output=True, text=True,
+                ["git", "log", "--no-merges", "--format=%an", f"HEAD^1..{sha}"], capture_output=True, text=True,
             ).stdout.splitlines()
             ranked = sorted(set(authors), key=lambda a: -authors.count(a))
             record.update(status="merged", detail="" if how == "head" else "at its pin; its head does not merge",
