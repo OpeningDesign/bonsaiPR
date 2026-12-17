@@ -1,14 +1,31 @@
 {
   "base": "v0.9.0",
-  "base_commit": "554c92fdbe829d2857951314087d547649a81ccb",
+  "base_commit": "9b0dcc5ba951e22bc7b94c15ab88dec93fa41e87",
+  "branches": {
+    "rab_infrastructure": {
+      "after": "end",
+      "authors": [
+        "Richard Brice",
+        "Ryan Schultz"
+      ],
+      "built": "1d30184fc4436e7dea8f24006d16d2d93e378154",
+      "detail": "at its pin; its head does not merge",
+      "from": "IfcOpenShell/IfcOpenShell:rab_infrastructure",
+      "pin": {
+        "from": "theoryshaw/IfcOpenShell:branch-rab_infrastructure-on-v0.9.0",
+        "sha": "1d30184fc4436e7dea8f24006d16d2d93e378154"
+      },
+      "status": "merged"
+    }
+  },
   "counts": {
     "failed": 0,
-    "merged": 197,
+    "merged": 202,
     "skipped_conflict": 0,
     "skipped_draft": 0,
-    "total": 197
+    "total": 202
   },
-  "generated_at": "2026-12-10T21:40:18Z",
+  "generated_at": "2026-12-17T17:59:02Z",
   "glue": {
     "mirror-sync-profile-edits": {
       "after": [
@@ -25,11 +42,11 @@
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:be8688d710d043786f77fb78d3c892d209e213fad9491f52859d19012cf0d249",
+    "digest": "sha256:1a252bf9cff35a165105f52b6ec96577c40343f56d947d653950775064d39fc2",
     "mode": "allowlist",
     "name": "openingdesign",
-    "pinned_prs": 197,
-    "selected": 197,
+    "pinned_prs": 202,
+    "selected": 202,
     "url": "https://github.com/OpeningDesign/bonsaiPR/blob/main/profiles/openingdesign.json"
   },
   "prs": {
@@ -76,7 +93,7 @@
     "10137": {
       "author": "theoryshaw",
       "branch": "fix-reimport-empty-material-checksum",
-      "head": "91dc2ef",
+      "head": "4d32e41",
       "status": "merged",
       "title": "Bonsai: reimport geometry onto an object that has no mesh",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10137"
@@ -255,7 +272,7 @@
     "10501": {
       "author": "theoryshaw",
       "branch": "demolition_infill_7472_v090",
-      "head": "1004c0d",
+      "head": "148b0c6",
       "status": "merged",
       "title": "Bonsai: add demolition infills for new openings",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10501"
@@ -267,6 +284,49 @@
       "status": "merged",
       "title": "Bonsai: update a library type from its row's own library file",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10502"
+    },
+    "10515": {
+      "author": "theoryshaw",
+      "branch": "annotation_depth",
+      "head": "3003cab",
+      "pinned": true,
+      "status": "merged",
+      "tip": "c98864f",
+      "title": "Bonsai: place annotations at a per-drawing depth",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10515",
+      "via": "theoryshaw/IfcOpenShell:pr-10515-on-8304"
+    },
+    "10539": {
+      "author": "theoryshaw",
+      "branch": "fix-10538-underlay-collection-instances",
+      "head": "b18bfa1",
+      "status": "merged",
+      "title": "Render collection instances in drawing underlays",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10539"
+    },
+    "10564": {
+      "author": "theoryshaw",
+      "branch": "slab_polyline_no_container",
+      "head": "1398920",
+      "status": "merged",
+      "title": "Fix slab polyline crash with no default container",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10564"
+    },
+    "10571": {
+      "author": "rvullriede",
+      "branch": "fix/window-default-panels",
+      "head": "4dbadda",
+      "status": "merged",
+      "title": "Fix IndexError for default window panel properties",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10571"
+    },
+    "10585": {
+      "author": "theoryshaw",
+      "branch": "reference_image_on_annotation_8130",
+      "head": "cd7ffc7",
+      "status": "merged",
+      "title": "Bonsai: put a reference image on its IMAGE annotation (#8130)",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10585"
     },
     "5452": {
       "author": "chiragsingh1711",
@@ -626,7 +686,7 @@
     "8083": {
       "author": "theoryshaw",
       "branch": "parametric_dimensions",
-      "head": "5f642b8",
+      "head": "8f76ad1",
       "status": "merged",
       "title": "Parametric dimensions",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8083"
@@ -674,7 +734,7 @@
     "8171": {
       "author": "theoryshaw",
       "branch": "drawing_render_overrides",
-      "head": "d678a01",
+      "head": "3f74aed",
       "status": "merged",
       "title": "Add per-drawing render overrides (status_render module)",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8171"
@@ -1381,7 +1441,7 @@
     "9320": {
       "author": "theoryshaw",
       "branch": "fix_drawing_camera_rebuild",
-      "head": "1f52598",
+      "head": "71e3cb5",
       "status": "merged",
       "title": "Fix reflected plan drawings rebuilding their camera on every create_drawing",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9320"
@@ -1625,8 +1685,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612102138",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612102138"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,

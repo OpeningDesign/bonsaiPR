@@ -460,3 +460,13 @@
 {"ts": "2026-12-10T20:41:35Z", "order": "recorded", "pr": 10479, "event": "added", "to": "merged"}
 {"ts": "2026-12-10T20:41:35Z", "order": "recorded", "pr": 10501, "event": "added", "to": "merged"}
 {"ts": "2026-12-10T20:41:35Z", "order": "recorded", "pr": 10502, "event": "added", "to": "merged"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 8083, "event": "updated", "status": "merged", "from_head": "5f642b8", "to_head": "8f76ad1"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 8171, "event": "updated", "status": "merged", "from_head": "d678a01", "to_head": "3f74aed"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 9320, "event": "updated", "status": "merged", "from_head": "1f52598", "to_head": "71e3cb5"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 10137, "event": "updated", "status": "merged", "from_head": "91dc2ef", "to_head": "4d32e41"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 10501, "event": "updated", "status": "merged", "from_head": "1004c0d", "to_head": "148b0c6"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 10515, "event": "added", "to": "merged"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 10539, "event": "added", "to": "merged"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 10564, "event": "added", "to": "merged"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 10571, "event": "added", "to": "merged"}
+{"ts": "2026-12-17T17:59:02Z", "order": "recorded", "pr": 10585, "event": "added", "to": "merged"}
