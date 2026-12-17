@@ -21,12 +21,18 @@ This checks each residue commit three ways, cheapest first:
 Generated with the assistance of an AI coding tool.
 """
 
+import io
 import re
 import subprocess
+import tokenize
 from collections import Counter
 
 RE_PR_MENTION = re.compile(r"(?:#|/pull/)(\d{3,6})\b")
 SQUASH_OVERLAP = 0.8  # share of the commit's added lines a PR must also add
+# Past this, blame and name tracing say little and cost minutes: a 117-file
+# squash of someone's branch was called glue between 23 PRs.
+LARGE_FILES, LARGE_LINES = 40, 3000
+RE_SQUASHED_BRANCH = re.compile(r"\b(?:origin|upstream)/([\w./-]+)")
 
 
 def _git(repo, *args, input=None):
@@ -169,14 +175,27 @@ class Explainer:
         Blame sees only the lines a commit changes. A fix that edits #10479's
         lines to use #10478's new `library_path` depends on #10478 all the same.
         """
-        added = _added_lines(_git(self.repo, "show", "--format=", sha).stdout)
-        removed = {
-            l[1:].strip() for l in _git(self.repo, "show", "--format=", sha).stdout.splitlines()
-            if l.startswith("-") and not l.startswith("---")
-        }
+        # Names from code only, by Python's own tokenizer, on the lines the commit
+        # adds: words in comments and docstrings are not names.
         tokens = set()
-        for line in added - removed:
-            tokens.update(t for t in re.findall(r"[A-Za-z_][A-Za-z0-9_]{3,}", line) if not t.isupper())
+        diff = _git(self.repo, "diff", "-U0", f"{sha}^", sha, "--", "*.py").stdout
+        added_at, path = {}, None
+        for line in diff.splitlines():
+            if line.startswith("+++ b/"):
+                path = line[6:]
+            m = re.match(r"^@@ -\d+(?:,\d+)? \+(\d+)(?:,(\d+))? @@", line)
+            if m and path:
+                start, count = int(m.group(1)), int(m.group(2) if m.group(2) is not None else 1)
+                added_at.setdefault(path, set()).update(range(start, start + count))
+        for path, lines in added_at.items():
+            text = _git(self.repo, "show", f"{sha}:{path}").stdout
+            try:
+                for tok in tokenize.generate_tokens(io.StringIO(text).readline):
+                    if tok.type == tokenize.NAME and tok.start[0] in lines and len(tok.string) > 3:
+                        tokens.add(tok.string)
+            except (tokenize.TokenError, IndentationError, SyntaxError):
+                continue
+        tokens = {t for t in tokens if not t.isupper()}
         new = [t for t in sorted(tokens) if _git(self.repo, "grep", "-q", "-w", t, self.base, "--", "src/").returncode != 0]
         if not new:
             return {}
@@ -231,6 +250,17 @@ class Explainer:
         if squash:
             out.update(kind="squash", prs=[squash["pr"]], detail=f"matches #{squash['pr']} ({squash['match']})")
             return out
+        added = sum(
+            int(n) for n, *_ in (l.split("\t") for l in _git(self.repo, "show", "--numstat", "--format=", sha).stdout.splitlines())
+            if n.isdigit()
+        )
+        if len(files) > LARGE_FILES or added > LARGE_LINES:
+            branch = RE_SQUASHED_BRANCH.search(message)
+            source = f"; its message names branch {branch.group(1)}" if branch else ""
+            out.update(kind="large", prs=[], detail=f"{len(files)} files, {added} added lines: too large to place by blame{source}")
+            if fork := self.on_fork(sha):
+                out["fork_branch"] = fork
+            return out
         owners = self.blamed_prs(sha)
         changed = sorted((p for p in owners if p != "upstream"), key=self.branch_prs.index)
         uses = self.names_from_prs(sha, files, exclude=set(changed))
@@ -267,6 +297,8 @@ def render(explained):
             lines.append(f"       -> select #{e['prs'][0]} instead; the squash then adds nothing")
         elif e["kind"] == "fix":
             lines.append(f"       -> put it on #{e['prs'][0]}'s branch")
+        elif e["kind"] == "large":
+            lines.append("       -> probably someone's branch or a whole feature: find its PR, or carry it some other way")
         elif e["kind"] == "glue":
             after = ", ".join(map(str, e["prs"]))
             lines.append("       -> a glue entry (rebuild the commit on a parent holding those PRs, push it, fill in sha):")

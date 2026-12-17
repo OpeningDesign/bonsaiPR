@@ -186,6 +186,46 @@ def _normalize_pin_sources(raw):
     return sources
 
 
+AFTER_END = "end"
+
+
+def _normalize_after(value):
+    """`after` as a list of PR numbers, or "end" for after every PR."""
+    if isinstance(value, str) and value.strip().lower() == AFTER_END:
+        return AFTER_END
+    out = []
+    for n in value or []:
+        try:
+            out.append(int(str(n).lstrip("#")))
+        except (TypeError, ValueError):
+            continue
+    return out
+
+
+def _normalize_branches(raw):
+    """The profile's branches: work that is on a branch but in no PR.
+
+    Upstream keeps feature branches without PRs - rab_infrastructure held 90
+    commits of alignment work - and a curator may want one in the build. A
+    branch entry merges the branch's current head (a real merge, so its authors
+    keep their commits), right after its `after` PRs or at the "end", falling
+    back to `pin` ({"sha", "from"}) when the head does not merge.
+    """
+    out = []
+    for entry in raw or []:
+        if not isinstance(entry, dict):
+            continue
+        pin = entry.get("pin") if isinstance(entry.get("pin"), dict) else {}
+        out.append({
+            "name": str(entry.get("name") or "").strip(),
+            "from": str(entry.get("from") or "").strip(),
+            "after": _normalize_after(entry.get("after", AFTER_END)),
+            "pin": {"sha": str(pin.get("sha") or "").strip(), "from": str(pin.get("from") or "").strip()} if pin else None,
+            "note": str(entry.get("note") or "").strip(),
+        })
+    return out
+
+
 def _normalize_glue(raw):
     """The profile's glue: curator's commits applied after the PRs they join.
 
@@ -199,15 +239,9 @@ def _normalize_glue(raw):
     for entry in raw or []:
         if not isinstance(entry, dict):
             continue
-        after = []
-        for n in entry.get("after") or []:
-            try:
-                after.append(int(str(n).lstrip("#")))
-            except (TypeError, ValueError):
-                continue
         out.append({
             "name": str(entry.get("name") or "").strip(),
-            "after": after,
+            "after": _normalize_after(entry.get("after")),
             "sha": str(entry.get("sha") or "").strip(),
             "from": str(entry.get("from") or "").strip(),
             "note": str(entry.get("note") or "").strip(),
@@ -282,6 +316,7 @@ class Profile:
         self.pins = _normalize_pins(self.data.get("pin"))
         self.pin_sources = _normalize_pin_sources(self.data.get("pin"))
         self.glue = _normalize_glue(self.data.get("glue"))
+        self.branches = _normalize_branches(self.data.get("branches"))
         self.orders = self.data.get("orders") or []
 
     # -- compat surface: exactly what 00_clone_merge already consumes -------- #
@@ -378,6 +413,8 @@ class Profile:
             bits.append(f"pinned-elsewhere={len(self.pin_sources)}")
         if self.glue:
             bits.append(f"glue={len(self.glue)}")
+        if self.branches:
+            bits.append(f"branches={len(self.branches)}")
         if self.prefer:
             bits.append(f"prefer={len(self.prefer)}")
         if self.exclude_cpp:
@@ -551,12 +588,26 @@ def validate(data, source="(profile)"):
             warnings.append(f"{source}: glue {label!r} 'from' must be 'owner/repo:ref' or 'owner/repo#N'")
         if not entry["after"]:
             warnings.append(f"{source}: glue {label!r} names no 'after' PRs, so it applies before every PR")
-        missing = [n for n in entry["after"] if mode == MODE_ALLOWLIST and n not in selected]
+        missing = [n for n in (entry["after"] if entry["after"] != AFTER_END else []) if mode == MODE_ALLOWLIST and n not in selected]
         if missing:
             warnings.append(
                 f"{source}: glue {label!r} comes after PRs the profile does not select "
                 f"({', '.join(f'#{n}' for n in missing)}); they count as part of the base"
             )
+
+    for i, entry in enumerate(_normalize_branches(data.get("branches"))):
+        label = entry["name"] or f"branches[{i}]"
+        if not entry["name"]:
+            warnings.append(f"{source}: branches[{i}] has no name")
+        elif entry["name"] in names:
+            warnings.append(f"{source}: name {entry['name']!r} is used twice among glue and branches")
+        names.add(entry["name"])
+        parsed = parse_pin_source(entry["from"])
+        if not parsed or "#" in entry["from"]:
+            warnings.append(f"{source}: branch {label!r} 'from' must be 'owner/repo:branch'")
+        pin = entry["pin"]
+        if pin and not (re.fullmatch(r"[0-9a-fA-F]{40}", pin["sha"]) and parse_pin_source(pin["from"])):
+            warnings.append(f"{source}: branch {label!r} pin needs a full 'sha' and a 'from'")
 
     if mode == MODE_ALLOWLIST and not (select.get("prs") or select.get("authors")):
         warnings.append(f"{source}: allowlist profile selects nothing")
@@ -793,8 +844,13 @@ def main(argv=None):
             print(f"  pins            {profile.pins}")
         if profile.pin_sources:
             print(f"  pinned from     {profile.pin_sources}")
+        def where(after):
+            return "at the end" if after == AFTER_END else "after #" + ", #".join(map(str, after))
         for entry in profile.glue:
-            print(f"  glue            {entry['name']}: {entry['sha'][:10]} from {entry['from']}, after #{', #'.join(map(str, entry['after']))}")
+            print(f"  glue            {entry['name']}: {entry['sha'][:10]} from {entry['from']}, {where(entry['after'])}")
+        for entry in profile.branches:
+            pin = f", pin {entry['pin']['sha'][:10]} from {entry['pin']['from']}" if entry["pin"] else ""
+            print(f"  branch          {entry['name']}: {entry['from']}, {where(entry['after'])}{pin}")
         if profile.prefer:
             print(f"  prefer          {profile.prefer}")
         arch = profile.architectural_objections()

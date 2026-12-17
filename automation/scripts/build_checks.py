@@ -120,7 +120,11 @@ def find_import_time_bim_access(bim_dir):
                 yield st
 
     found = []
-    for root, _, files in os.walk(bim_dir):
+    for root, dirs, files in os.walk(bim_dir):
+        # A folder without __init__.py is not a package, so nothing in it loads
+        # as bonsai.bim.*: rab_infrastructure's alignment/dev_tests are scripts
+        # run by hand inside Blender, and were 35 false alarms.
+        dirs[:] = [d for d in dirs if os.path.exists(os.path.join(root, d, "__init__.py"))]
         for name in files:
             if not name.endswith(".py"):
                 continue
