@@ -113,7 +113,8 @@ class Plan:
 
     def apply_glue(self, head, entry, landed):
         """(new head, (status, detail)) for one glue entry, cherry-picked as stage 0 does."""
-        blocked = [n for n in entry["after"] if n in self.order and n not in landed]
+        after = entry["after"] if entry["after"] != bonsaipr_profile.AFTER_END else []
+        blocked = [n for n in after if n in self.order and n not in landed]
         if blocked:
             return head, ("skipped", f"#{', #'.join(map(str, blocked))} did not land")
         sha = self.repo.resolve(entry["sha"])
@@ -132,23 +133,56 @@ class Plan:
         new = self.repo.git("commit-tree", tree, "-p", head, "-m", f"glue {entry['name']}").stdout.strip()
         return new, ("applied", "")
 
+    def apply_branch(self, head, entry, landed):
+        """(new head, (status, detail)) for one branch entry, merged as stage 0 does: head, else pin."""
+        after = entry["after"] if entry["after"] != bonsaipr_profile.AFTER_END else []
+        blocked = [n for n in after if n in self.order and n not in landed]
+        if blocked:
+            return head, ("skipped", f"#{', #'.join(map(str, blocked))} did not land")
+        tries = []
+        if parsed := bonsaipr_profile.parse_pin_source(entry["from"]):
+            if self.repo.git("fetch", "-q", parsed[0], parsed[1]).returncode == 0:
+                tries.append((self.repo.resolve("FETCH_HEAD"), "head"))
+        pin = entry["pin"]
+        if pin:
+            if not self.repo.resolve(pin["sha"]) and (p := bonsaipr_profile.parse_pin_source(pin["from"])):
+                self.repo.git("fetch", "-q", p[0], p[1])
+            if self.repo.resolve(pin["sha"]):
+                tries.append((self.repo.resolve(pin["sha"]), "pin"))
+        files = []
+        for sha, how in tries:
+            new, files = self.repo.merge(head, sha)
+            if new:
+                return new, ("merged", "" if how == "head" else "at its pin; its head does not merge")
+        if not tries:
+            return head, ("skipped", f"could not fetch {entry['from']}")
+        return head, ("conflict", ", ".join(os.path.basename(p) for p in files))
+
     def run(self):
         """Replay every PR. Returns (tip, results, steps): results is {pr: (status, detail)},
         steps the (pr, head after it) of every landed PR, for culprit searches."""
         head = self.base
         results, steps = {}, []
         index = {n: i for i, n in enumerate(self.order)}
+        def due_index(after):
+            if after == bonsaipr_profile.AFTER_END:
+                return len(self.order) - 1
+            return max((index[n] for n in after if n in index), default=-1)
+
+        # Branches before glue at the same place, as stage 0 does.
         glue_due = sorted(
-            ((max((index[n] for n in g["after"] if n in index), default=-1), g) for g in self.profile.glue),
-            key=lambda item: item[0],
+            [(due_index(b["after"]), 0, "branch", b) for b in self.profile.branches]
+            + [(due_index(g["after"]), 1, "glue", g) for g in self.profile.glue],
+            key=lambda item: item[:2],
         )
         self.glue_results = {}
 
         def apply_due(before_index, head):
             while glue_due and glue_due[0][0] < before_index:
-                _, entry = glue_due.pop(0)
+                _, _, kind, entry = glue_due.pop(0)
                 landed = {m for m, (st, _) in results.items() if st in ("landed", "resolved")}
-                head, self.glue_results[entry["name"]] = self.apply_glue(head, entry, landed)
+                apply = self.apply_branch if kind == "branch" else self.apply_glue
+                head, self.glue_results[f"{kind} {entry['name']}"] = apply(head, entry, landed)
             return head
 
         for i, n in enumerate(self.order):
@@ -338,7 +372,7 @@ def main(argv=None):
     if args.command == "replay":
         summarize(results)
         for name, (status, detail) in plan.glue_results.items():
-            print(f"  glue {name}: {status}" + (f" ({detail})" if detail else ""))
+            print(f"  {name}: {status}" + (f" ({detail})" if detail else ""))
         print(f"tip {tip}")
         if resolver:
             prs = [(n, sha) for n, _, sha in steps if args.divergence or results[n][0] == "resolved"]

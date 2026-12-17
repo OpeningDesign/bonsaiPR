@@ -409,6 +409,30 @@ PRs, because it's your code, not an author's. Make its parent a commit that
 already holds the PRs it joins (for example one PR's head with the other merged
 in), so the cherry-pick applies just the fix.
 
+**Branches: work that has no PR.** Upstream sometimes keeps a feature on a
+branch without a PR; `rab_infrastructure` held 90 commits of alignment work.
+To build one in, list it under `branches`:
+
+```json
+"branches": [
+  {
+    "name": "rab_infrastructure",
+    "from": "IfcOpenShell/IfcOpenShell:rab_infrastructure",
+    "after": "end",
+    "pin": {"sha": "1d30184fc4…", "from": "theoryshaw/IfcOpenShell:branch-rab_infrastructure-on-v0.9.0"}
+  }
+]
+```
+
+Stage 0 merges the branch's current head, a real merge, so its authors keep
+their commits. It goes right after its `after` PRs, or after every PR with
+`"end"`, which glue accepts too. When the head doesn't merge, the `pin` is used
+instead; typically that's the branch with the base merged in and the conflicts
+resolved, which `replay.py --resolve-from` can do from your build branch. The
+report lists branches in their own table with their authors, and the manifest
+records them under `branches`. When the branch gets a PR, select the PR instead
+and remove the entry.
+
 ### 6.3 Replaying locally, and keeping your own PRs clear of each other
 
 `automation/scripts/replay.py` builds the profile the way stage 0 does, without

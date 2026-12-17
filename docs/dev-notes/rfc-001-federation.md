@@ -1,7 +1,7 @@
 # RFC-001 — federated curated builds
 
 **Branch:** `feat/rfc-001-federation` · **PR:** falken10vdl/bonsaiPR#11 (draft)
-**Status as of:** 2026-12-10
+**Status as of:** 2026-12-17
 
 The **engineering log for this subsystem** — permanent, and rewritten as things
 change, rather than a branch note deleted when its PR merges. Federation will
@@ -33,7 +33,8 @@ bit us, and what is still open.
 | — | `replay.py` (replay / culprit / check-pr) + `build_checks.py` shared by stages 0 and 1 | done |
 | — | `replay.py --resolve-from`: resolve conflicts from the curator's build branch by context, divergence check, `--write-pins` (`branch_resolutions.py`) | done |
 | — | glue entries: curator's commits joining PRs, cherry-picked after their `after` PRs | done |
-| — | distill explains residue: squash / glue / fix / own, `--fork` (`residue_explain.py`) | done |
+| — | distill explains residue: squash / glue / fix / own / large, `--fork` (`residue_explain.py`) | done |
+| — | branch entries: work in no PR, merged at its head or pin, credited to its authors | done, untested in CI |
 | — | manifest consolidated onto stage 0 | done |
 | — | `docs/TUTORIAL.md` — curator + subscriber walkthrough | done |
 | 4 / 5 | maintainer digest / attestations | **need buy-in — nothing to build until someone asks** |
@@ -69,6 +70,17 @@ both statements, not routine.
 ---
 
 ## Things that cost real time
+
+- **A large residue commit swamps the name trace.** A 117-file squash of
+  upstream's `rab_infrastructure` (2026-12-17) was called glue between 23 PRs,
+  matched on words in comments ("Commits", "Saikei"), and the distill took over
+  ten minutes. Names now come from Python's tokenizer only, and a commit over 40
+  files or 3,000 added lines is reported as `large`, with the branch its message
+  names.
+- **The import-time scan must skip what is not a package.** `rab_infrastructure`
+  brought 38 `alignment/dev_tests` scripts that reach `bonsai.bim.handler` at top
+  level; they are run by hand in Blender and never imported, but stage 1 would
+  have failed the build on 35 hits. Folders without `__init__.py` are skipped.
 
 - **Tooling kept in a temp folder is tooling you will rewrite.** The replay,
   culprit and check scripts lived in a session scratchpad, and a temp cleanup
