@@ -1,12 +1,11 @@
 {
   "base": "v0.9.0",
-  "base_commit": "9b0dcc5ba951e22bc7b94c15ab88dec93fa41e87",
+  "base_commit": "a08db32be551d89b37b0e8522e84d12586d3f9b0",
   "branches": {
     "rab_infrastructure": {
       "after": "end",
       "authors": [
-        "Richard Brice",
-        "Ryan Schultz"
+        "Richard Brice"
       ],
       "built": "1d30184fc4436e7dea8f24006d16d2d93e378154",
       "detail": "at its pin; its head does not merge",
@@ -20,12 +19,12 @@
   },
   "counts": {
     "failed": 0,
-    "merged": 202,
+    "merged": 209,
     "skipped_conflict": 0,
     "skipped_draft": 0,
-    "total": 202
+    "total": 209
   },
-  "generated_at": "2026-12-17T18:03:59Z",
+  "generated_at": "2026-12-29T15:21:36Z",
   "glue": {
     "mirror-sync-profile-edits": {
       "after": [
@@ -42,11 +41,11 @@
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:1a252bf9cff35a165105f52b6ec96577c40343f56d947d653950775064d39fc2",
+    "digest": "sha256:2b1bad123ca86b3e9a8b3712a519b16f6b74c5173bf88ea3aaa7d888148bc48c",
     "mode": "allowlist",
     "name": "openingdesign",
-    "pinned_prs": 202,
-    "selected": 202,
+    "pinned_prs": 209,
+    "selected": 209,
     "url": "https://github.com/OpeningDesign/bonsaiPR/blob/main/profiles/openingdesign.json"
   },
   "prs": {
@@ -89,14 +88,6 @@
       "status": "merged",
       "title": "Bonsai: reload past a stale type mesh on Update Representation",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10100"
-    },
-    "10137": {
-      "author": "theoryshaw",
-      "branch": "fix-reimport-empty-material-checksum",
-      "head": "4d32e41",
-      "status": "merged",
-      "title": "Bonsai: reimport geometry onto an object that has no mesh",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10137"
     },
     "10139": {
       "author": "theoryshaw",
@@ -304,6 +295,22 @@
       "title": "Render collection instances in drawing underlays",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10539"
     },
+    "10541": {
+      "author": "carlopav",
+      "branch": "fix/cost-deep-purge",
+      "head": "792049b",
+      "status": "merged",
+      "title": "cost: purge orphaned values on removal (#10540)",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10541"
+    },
+    "10543": {
+      "author": "carlopav",
+      "branch": "fix/conversion-unit-reuse-si",
+      "head": "752060c",
+      "status": "merged",
+      "title": "Reuse the SI unit in add_conversion_based_unit",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10543"
+    },
     "10564": {
       "author": "theoryshaw",
       "branch": "slab_polyline_no_container",
@@ -320,13 +327,62 @@
       "title": "Fix IndexError for default window panel properties",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10571"
     },
-    "10585": {
-      "author": "theoryshaw",
-      "branch": "reference_image_on_annotation_8130",
-      "head": "cd7ffc7",
+    "10604": {
+      "author": "carlopav",
+      "branch": "fix/sheet-titleblock-data-uri",
+      "head": "5e5b500",
       "status": "merged",
-      "title": "Bonsai: put a reference image on its IMAGE annotation (#8130)",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10585"
+      "title": "Bonsai: don't crash on titleblocks with embedded images",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10604"
+    },
+    "10621": {
+      "author": "carlopav",
+      "branch": "persist-material-layers-toggle",
+      "head": "cc4be0b",
+      "pinned": true,
+      "status": "merged",
+      "tip": "52bd267",
+      "title": "Bonsai: persist Generate Material Layers in drawings",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10621",
+      "via": "theoryshaw/IfcOpenShell:pr-10621-on-10515"
+    },
+    "10624": {
+      "author": "carlopav",
+      "branch": "migrate-door-window-styles-ifc4x3",
+      "head": "905d9ae",
+      "status": "merged",
+      "title": "Migrate IfcDoorStyle/IfcWindowStyle when upgrading to IFC4X3",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10624"
+    },
+    "10662": {
+      "author": "carlopav",
+      "branch": "fix-drawing-style-resolution",
+      "head": "b31e1a1",
+      "pinned": true,
+      "status": "merged",
+      "tip": "4d5cd4a",
+      "title": "Bonsai: keep the drawing's render size on style changes",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10662",
+      "via": "theoryshaw/IfcOpenShell:pr-10662-on-9320"
+    },
+    "10666": {
+      "author": "carlopav",
+      "branch": "drawing-camera-relative-shadows",
+      "head": "9092600",
+      "pinned": true,
+      "status": "merged",
+      "tip": "d420836",
+      "title": "Bonsai: drawing-relative shadows for drawing styles",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10666",
+      "via": "theoryshaw/IfcOpenShell:pr-10666-on-9557"
+    },
+    "10680": {
+      "author": "carlopav",
+      "branch": "hide-cursor-in-underlay",
+      "head": "b1c5690",
+      "status": "merged",
+      "title": "Bonsai: hide the 3D cursor in viewport-rendered underlays",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10680"
     },
     "5452": {
       "author": "chiragsingh1711",
@@ -742,7 +798,7 @@
     "8174": {
       "author": "carlopav",
       "branch": "fix-spatialzone-outliner-collection",
-      "head": "29b12af",
+      "head": "cbe417d",
       "status": "merged",
       "title": "Place IfcSpatialZone in its spatial parent's collection instead of Unsorted",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8174"
@@ -826,14 +882,6 @@
       "status": "merged",
       "title": "IfcClash: default NotRequired clash set keys instead of asserting (#8224)",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8257"
-    },
-    "8263": {
-      "author": "petruconduraru",
-      "branch": "fix/add-reference-image-kwarg-8130",
-      "head": "65b08c3",
-      "status": "merged",
-      "title": "Bonsai: drop stale kwarg when invoking add_reference_image (#8130)",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/8263"
     },
     "8264": {
       "author": "petruconduraru",
@@ -1446,6 +1494,25 @@
       "title": "Fix reflected plan drawings rebuilding their camera on every create_drawing",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9320"
     },
+    "9340": {
+      "author": "carlopav",
+      "branch": "bonsai-cad-intersect-perf",
+      "head": "0e01340",
+      "pinned": true,
+      "status": "merged",
+      "tip": "219c4d1",
+      "title": "Bonsai: reduce CPU cost of the proximity snap path",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9340",
+      "via": "theoryshaw/IfcOpenShell:pr-9340-on-v0.9.0"
+    },
+    "9351": {
+      "author": "carlopav",
+      "branch": "bonsai/schedule-cell-borders",
+      "head": "96235ad",
+      "status": "merged",
+      "title": "Bonsai: scheduler: draw the cell borders a schedule's spreadsheet declares",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9351"
+    },
     "9370": {
       "author": "theoryshaw",
       "branch": "fix-sheet-presentation-attr-ids",
@@ -1553,10 +1620,13 @@
     "9555": {
       "author": "theoryshaw",
       "branch": "sheet_template_api",
-      "head": "931af58",
+      "head": "0603676",
+      "pinned": true,
       "status": "merged",
+      "tip": "b56c91c",
       "title": "Bonsai: a web API for tools that display and edit sheets without building them",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9555"
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/9555",
+      "via": "theoryshaw/IfcOpenShell:pr-9555-on-8083"
     },
     "9557": {
       "author": "theoryshaw",
@@ -1685,8 +1755,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612171801",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612171801"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
