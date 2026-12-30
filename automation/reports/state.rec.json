@@ -2,6 +2,21 @@
   "base": "v0.9.0",
   "base_commit": "a08db32be551d89b37b0e8522e84d12586d3f9b0",
   "branches": {
+    "external-svg-editor-attributes": {
+      "after": "end",
+      "authors": [
+        "Petru Conduraru",
+        "Ryan Schultz"
+      ],
+      "built": "9ac1b3e23d21bcf02d2661f76e0177db33eceffb",
+      "detail": "",
+      "from": "theoryshaw/IfcOpenShell:fix/external-svg-editor-attributes",
+      "pin": {
+        "from": "theoryshaw/IfcOpenShell:fix/external-svg-editor-attributes",
+        "sha": "9ac1b3e23d21bcf02d2661f76e0177db33eceffb"
+      },
+      "status": "merged"
+    },
     "rab_infrastructure": {
       "after": "end",
       "authors": [
@@ -24,7 +39,7 @@
     "skipped_draft": 0,
     "total": 210
   },
-  "generated_at": "2026-12-30T15:36:02Z",
+  "generated_at": "2026-12-30T16:29:45Z",
   "glue": {
     "mirror-sync-profile-edits": {
       "after": [
@@ -54,7 +69,7 @@
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:aa7e33b07759f61003391684f2919e70ac998af9600870b0cf83a0db717e232d",
+    "digest": "sha256:17b6e7036aef3cdda0ca70f3afb4a97efc42b9e72d75809375f20c395633071f",
     "mode": "allowlist",
     "name": "openingdesign",
     "pinned_prs": 210,
@@ -1779,8 +1794,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612301534",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301534"
+    "tag": "v0.9.0-alpha2612301628",
+    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301628"
   },
   "removed_api_calls": [],
   "schema": 2,
