@@ -24,7 +24,7 @@
     "skipped_draft": 0,
     "total": 210
   },
-  "generated_at": "2026-12-30T00:45:39Z",
+  "generated_at": "2026-12-30T15:36:02Z",
   "glue": {
     "mirror-sync-profile-edits": {
       "after": [
@@ -35,13 +35,26 @@
       "from": "theoryshaw/IfcOpenShell:glue/mirror-sync-profile-edits",
       "sha": "aafc063a4422a75d89c2a2d0af1e6ad3137b3fc9",
       "status": "applied"
+    },
+    "select-cut-elements": {
+      "after": [
+        8153,
+        9316,
+        10153,
+        10202,
+        10681
+      ],
+      "detail": "",
+      "from": "theoryshaw/IfcOpenShell:glue/select-cut-elements",
+      "sha": "2c6f901a43673eede11825329e728ae710855a02",
+      "status": "applied"
     }
   },
   "merge_order": "recorded",
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:5097e281e89b7661314aea03512064dc446cecb61cebe707c0fbad528318f744",
+    "digest": "sha256:aa7e33b07759f61003391684f2919e70ac998af9600870b0cf83a0db717e232d",
     "mode": "allowlist",
     "name": "openingdesign",
     "pinned_prs": 210,
@@ -349,7 +362,7 @@
     "10624": {
       "author": "carlopav",
       "branch": "migrate-door-window-styles-ifc4x3",
-      "head": "905d9ae",
+      "head": "7712f4b",
       "status": "merged",
       "title": "Migrate IfcDoorStyle/IfcWindowStyle when upgrading to IFC4X3",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10624"
@@ -387,10 +400,10 @@
     "10681": {
       "author": "theoryshaw",
       "branch": "browser_svg_overlay",
-      "head": "da258ed",
+      "head": "579224a",
       "pinned": true,
       "status": "merged",
-      "tip": "b2ed545",
+      "tip": "69820a2",
       "title": "Bonsai: show the drawing SVG live in its camera view",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10681",
       "via": "theoryshaw/IfcOpenShell:pr-10681-on-10501"
@@ -1766,8 +1779,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612300043",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612300043"
+    "tag": "v0.9.0-alpha2612301534",
+    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301534"
   },
   "removed_api_calls": [],
   "schema": 2,
