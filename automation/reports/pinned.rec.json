@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-30T17:02:42Z",
+  "generated_at": "2026-12-30T18:30:20Z",
   "order": "rec",
   "pinned": {
+    "10347": "68016d4961aa03085b2d835a188f22b6dbd3ca13",
     "10478": "5cd81481ae836d7fb5ae17a71e84526d16a4a759",
     "10515": "3003cab5cdcab0d77098d42fe36359c9a257ab9f",
     "10621": "cc4be0bb8125b1fb7c94cd280d299f4a1d4a795a",
@@ -15,6 +16,7 @@
   },
   "schema": 1,
   "via": {
+    "10347": "theoryshaw/IfcOpenShell:pr-10347-on-8200",
     "10478": "theoryshaw/IfcOpenShell:pr-10478-on-8352",
     "10515": "theoryshaw/IfcOpenShell:pr-10515-on-8304",
     "10621": "theoryshaw/IfcOpenShell:pr-10621-on-10515",

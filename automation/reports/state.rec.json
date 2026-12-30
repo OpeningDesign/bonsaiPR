@@ -39,7 +39,7 @@
     "skipped_draft": 0,
     "total": 210
   },
-  "generated_at": "2026-12-30T17:03:03Z",
+  "generated_at": "2026-12-30T18:30:39Z",
   "glue": {
     "mirror-sync-profile-edits": {
       "after": [
@@ -69,7 +69,7 @@
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:17b6e7036aef3cdda0ca70f3afb4a97efc42b9e72d75809375f20c395633071f",
+    "digest": "sha256:67d4ca1ce150407457bb6ea88e4dfbf494ec253bfc1e52e8dd3e47299c32641a",
     "mode": "allowlist",
     "name": "openingdesign",
     "pinned_prs": 210,
@@ -192,15 +192,18 @@
     "10347": {
       "author": "theoryshaw",
       "branch": "multi_item_edit_6286",
-      "head": "1ac2478",
+      "head": "68016d4",
+      "pinned": true,
       "status": "merged",
+      "tip": "fda8bc4",
       "title": "Bonsai: edit several representation items at once",
-      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10347"
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10347",
+      "via": "theoryshaw/IfcOpenShell:pr-10347-on-8200"
     },
     "10348": {
       "author": "theoryshaw",
       "branch": "extrusion_handle_10346",
-      "head": "11dbd43",
+      "head": "3d2c28f",
       "status": "merged",
       "title": "Bonsai: edit extrusion depth and direction with a handle in edit mode",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10348"
@@ -224,7 +227,7 @@
     "10368": {
       "author": "theoryshaw",
       "branch": "shape_aspect_material_ui",
-      "head": "56a728a",
+      "head": "39c2b7c",
       "status": "merged",
       "title": "Bonsai: material constituents, separate and join for representation items",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10368"
@@ -248,7 +251,7 @@
     "10400": {
       "author": "theoryshaw",
       "branch": "revolve_item_handles",
-      "head": "f6ed2f5",
+      "head": "3be5448",
       "status": "merged",
       "title": "Bonsai: edit revolved items with handles in edit mode",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10400"
@@ -1794,8 +1797,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612301701",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301701"
+    "tag": "v0.9.0-alpha2612301828",
+    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612301828"
   },
   "removed_api_calls": [],
   "schema": 2,
