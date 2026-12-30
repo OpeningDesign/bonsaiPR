@@ -7,7 +7,7 @@
       "id": "bonsaiPR",
       "name": "Frankenstein_BonsaiPR",
       "tagline": "On-demand Bonsai builds with merged PRs for IfcOpenShell.",
-      "version": "0.9.0-alpha261229",
+      "version": "0.9.0-alpha261230",
       "type": "add-on",
       "maintainer": "falken10vdl <falken10vdl@gmail.com>",
       "license": [
@@ -46,16 +46,16 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612291524/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612291524-linux-x64.zip",
-      "archive_size": 170977585,
-      "archive_hash": "sha256:14b3d27222d217fda8476fdda87d7f689414db476f3cef5d7a4bc85653335134"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-linux-x64.zip",
+      "archive_size": 171009619,
+      "archive_hash": "sha256:bd2f8be5c2b0eba422910bc4c643df924efc05e9e3eb0e917136cc6af2514962"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsaiPR",
       "name": "Frankenstein_BonsaiPR",
       "tagline": "On-demand Bonsai builds with merged PRs for IfcOpenShell.",
-      "version": "0.9.0-alpha261229",
+      "version": "0.9.0-alpha261230",
       "type": "add-on",
       "maintainer": "falken10vdl <falken10vdl@gmail.com>",
       "license": [
@@ -94,16 +94,16 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612291524/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612291524-macos-arm64.zip",
-      "archive_size": 142701909,
-      "archive_hash": "sha256:e8b01c15517a1f2c2e8a6bbe8dd54b637413cf2500134e0d9f27c12dd42de8b0"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-macos-arm64.zip",
+      "archive_size": 142733929,
+      "archive_hash": "sha256:ca970e9c023ae3c6bfbeb6f418bba6483fe2a5da0aff1d701c69569e3cbd8c35"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsaiPR",
       "name": "Frankenstein_BonsaiPR",
       "tagline": "On-demand Bonsai builds with merged PRs for IfcOpenShell.",
-      "version": "0.9.0-alpha261229",
+      "version": "0.9.0-alpha261230",
       "type": "add-on",
       "maintainer": "falken10vdl <falken10vdl@gmail.com>",
       "license": [
@@ -142,16 +142,16 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612291524/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612291524-windows-x64.zip",
-      "archive_size": 143928893,
-      "archive_hash": "sha256:f626634d6b994565cc7fa4c9b20cd7241d47b1e6223f99aa71c937033c7a1e99"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py311-0.9.0-alpha2612300043-windows-x64.zip",
+      "archive_size": 143960897,
+      "archive_hash": "sha256:731313a9850c575c97443a8df669d3669a2f1bfc3f15423e55e35e04755b4359"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsaiPR",
       "name": "Frankenstein_BonsaiPR",
       "tagline": "On-demand Bonsai builds with merged PRs for IfcOpenShell.",
-      "version": "0.9.0-alpha261229",
+      "version": "0.9.0-alpha261230",
       "type": "add-on",
       "maintainer": "falken10vdl <falken10vdl@gmail.com>",
       "license": [
@@ -190,16 +190,16 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612291524/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612291524-linux-x64.zip",
-      "archive_size": 171616489,
-      "archive_hash": "sha256:d1a7b4d8d72e5113fe2dc7be29895271f36ac62a4da17f83fa3a53087e720623"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-linux-x64.zip",
+      "archive_size": 171648545,
+      "archive_hash": "sha256:8f69cb897576351674f2fa4441f6a0d027db560d4dbeba73f2bc661104c496d8"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsaiPR",
       "name": "Frankenstein_BonsaiPR",
       "tagline": "On-demand Bonsai builds with merged PRs for IfcOpenShell.",
-      "version": "0.9.0-alpha261229",
+      "version": "0.9.0-alpha261230",
       "type": "add-on",
       "maintainer": "falken10vdl <falken10vdl@gmail.com>",
       "license": [
@@ -238,16 +238,16 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612291524/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612291524-macos-arm64.zip",
-      "archive_size": 142688540,
-      "archive_hash": "sha256:152a27c4a6e485987edb5b6fffe422853ec383961aceea97757b886320090f5c"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-macos-arm64.zip",
+      "archive_size": 142720582,
+      "archive_hash": "sha256:fb15cec62fb55b7b4a94b7afc3ca762094da8cbfdd953f3e7d120d5f7dbd7855"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsaiPR",
       "name": "Frankenstein_BonsaiPR",
       "tagline": "On-demand Bonsai builds with merged PRs for IfcOpenShell.",
-      "version": "0.9.0-alpha261229",
+      "version": "0.9.0-alpha261230",
       "type": "add-on",
       "maintainer": "falken10vdl <falken10vdl@gmail.com>",
       "license": [
@@ -286,9 +286,9 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612291524/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612291524-windows-x64.zip",
-      "archive_size": 145847485,
-      "archive_hash": "sha256:8efcb8e74cd750727b71c5fec6b08a1286d5e8aa8515e522bd6388449a59a2c0"
+      "archive_url": "https://github.com/OpeningDesign/bonsaiPR/releases/download/v0.9.0-alpha2612300043/Frankenstein_bonsaiPR_py313-0.9.0-alpha2612300043-windows-x64.zip",
+      "archive_size": 145879534,
+      "archive_hash": "sha256:03849b2a7d1b1cd9d5a30fe9ed5250fc430f4c68847c2bcd817ccc96ce2cc99d"
     }
   ]
 }
