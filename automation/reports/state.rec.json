@@ -19,12 +19,12 @@
   },
   "counts": {
     "failed": 0,
-    "merged": 209,
+    "merged": 210,
     "skipped_conflict": 0,
     "skipped_draft": 0,
-    "total": 209
+    "total": 210
   },
-  "generated_at": "2026-12-29T15:26:24Z",
+  "generated_at": "2026-12-30T00:41:20Z",
   "glue": {
     "mirror-sync-profile-edits": {
       "after": [
@@ -41,11 +41,11 @@
   "profile": {
     "base_branch": "v0.9.0",
     "base_commit": null,
-    "digest": "sha256:2b1bad123ca86b3e9a8b3712a519b16f6b74c5173bf88ea3aaa7d888148bc48c",
+    "digest": "sha256:5097e281e89b7661314aea03512064dc446cecb61cebe707c0fbad528318f744",
     "mode": "allowlist",
     "name": "openingdesign",
-    "pinned_prs": 209,
-    "selected": 209,
+    "pinned_prs": 210,
+    "selected": 210,
     "url": "https://github.com/OpeningDesign/bonsaiPR/blob/main/profiles/openingdesign.json"
   },
   "prs": {
@@ -383,6 +383,17 @@
       "status": "merged",
       "title": "Bonsai: hide the 3D cursor in viewport-rendered underlays",
       "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10680"
+    },
+    "10681": {
+      "author": "theoryshaw",
+      "branch": "browser_svg_overlay",
+      "head": "da258ed",
+      "pinned": true,
+      "status": "merged",
+      "tip": "b2ed545",
+      "title": "Bonsai: show the drawing SVG live in its camera view",
+      "url": "https://github.com/IfcOpenShell/IfcOpenShell/pull/10681",
+      "via": "theoryshaw/IfcOpenShell:pr-10681-on-10501"
     },
     "5452": {
       "author": "chiragsingh1711",
@@ -1755,8 +1766,8 @@
     "instance": "https://github.com/OpeningDesign/bonsaiPR"
   },
   "release": {
-    "tag": "v0.9.0-alpha2612291524",
-    "url": "https://github.com/OpeningDesign/bonsaiPR/releases/tag/v0.9.0-alpha2612291524"
+    "tag": null,
+    "url": null
   },
   "removed_api_calls": [],
   "schema": 2,
